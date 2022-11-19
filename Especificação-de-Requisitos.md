@@ -111,15 +111,7 @@ A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um 
 | Emitir de Carteira de Filiado | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno) |
 | Relatório de aniversariantes do mês | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente |
 
-#### 4.4 Aplicações
-
-| **Nome da Aplicação** | **Descrição<br><hr>Casos de Uso** |
-| --- | --- |
-| FPIJ-App | Aplicação desktop para gerenciar as  transações de inserção, edição, busca e deleção de Filiados e Entidades. <br><hr> Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H155 |
-
-**4.5 Requisitos detalhados de Casos de Uso**
-
-**4.5.1  FPIJ-App – Requisitos**
+#### 4.4 Requisitos detalhados de Casos de Uso
 
 Esta seção lista todos os requisitos detalhados para FPIJ-App
 
@@ -130,7 +122,7 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 | E3-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades |
 | | |
 
-**5. Requisitos Não-Funcionais**
+#### 5. Requisitos Não-Funcionais
 
 Este Sistema não demanda grande capacidade de processamento
 
