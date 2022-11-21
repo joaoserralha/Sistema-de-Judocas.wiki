@@ -97,19 +97,16 @@ A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um 
 | --- | --- | --- | --- |
 | Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema |
 | Atualizar Aluno | E | 2 | Este caso de uso permite ao Secretário atualizar os dados de um aluno |
-| Apagar Aluno | E | 3 | Este caso de uso permite ao Secretário apagar do sistema o registro de um aluno |
-| Buscar Aluno | E | 4 | Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro |
-| Adicionar Professor | E | 5 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema |
-| Atualizar Professor | E | 6 | Este caso de uso permite ao Secretário atualizar os dados de um professor |
-| Apagar Professor | E | 7 | Este caso de uso permite ao Secretário apagar do sistema o registro de um professor |
-| Buscar Professor | E | 8 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro |
-| Adicionar Entidade | E | 9 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema |
-| Atualizar Entidade | E | 10 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade |
-| Apagar Entidade | E | 11 | Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade |
-| Buscar Entidade | E | 12 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ |
-| Emitir Relatórios | H | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades  |
-| Emitir de Carteira de Filiado | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno) |
-| Relatório de aniversariantes do mês | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente |
+| Buscar Aluno | E | 3 | Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro |
+| Adicionar Professor | E | 4 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema |
+| Atualizar Professor | E | 5 | Este caso de uso permite ao Secretário atualizar os dados de um professor |
+| Buscar Professor | E | 6 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro |
+| Adicionar Entidade | E | 7 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema |
+| Atualizar Entidade | E | 8| Este caso de uso permite ao Secretário atualizar os dados de uma entidade |
+| Buscar Entidade | E | 9| Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ |
+| Emitir Relatórios | H | 10 | Permite emitir relatórios referentes a Alunos, Professores e Entidades  |
+| Emitir de Carteira de Filiado | H | 11 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno) |
+| Relatório de aniversariantes do mês | H | 12 | Permite a emissão de relatório do filiados que aniversariam no mês corrente |
 
 #### 4.4 Requisitos detalhados de Casos de Uso
 
