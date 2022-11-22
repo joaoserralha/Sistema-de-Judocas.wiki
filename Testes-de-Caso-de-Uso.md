@@ -40,6 +40,7 @@
     * Telefone 2: " ".
     * Email: johndoe@mail.com
     * RG: 46.363.893-1
+    * Orgão Expedidor: SSP
     * CPF: 861.516.060-00
     * Faixas: N.A.
     * Observações: N.A.
