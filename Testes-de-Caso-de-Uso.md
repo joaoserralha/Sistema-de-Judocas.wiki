@@ -10,16 +10,17 @@
 
 ### 1.2 Tabela de Decisão
 
-| Condição | Cenário 01 |  Cenário 02 |
-| :- | :- | :- |
+| Condição | Cenário 01 |  Cenário 02 |  Cenário 03 |
+| :- | :- | :- |  :- |
 | Nome | Válido | Válido | Vazio |
 | Registro CBJ | Válido | Válido |  Vazio |
 | Data de nascimento | Válido | Inválido | Vazio |
 | Endereço | Válido | Válido |  Vazio |
-| Telefone 1 | Válido | Inválido |  Vazio |
-| Telefone 2 | Válido | Inválido | Válido | 
+| Telefone 1 | Válido | Inválido | Vazio |
+| Telefone 2 | Válido | Válido | Vazio | 
 | Email | Válido | Inválido | Vazio |
-| RG | Válido | Inválido | Vazio |
+| RG | Válido | Inválido | Vazio 
+| Orgão Expedidor | Válido | Válido | Vazio |
 | CPF | Válido | Inválido | Vazio |
 | Faixas | Válido | Válido | Válido |
 | Observações | Válido | Válido | Válido |
@@ -58,6 +59,7 @@
     * Telefone 2: " ".
     * Email:  @mail
     * RG: 46.363.893
+    * Orgão Expedidor: SSP
     * CPF: 861.516.060
     * Faixas: N.A.
     * Observações: N.A.
@@ -76,6 +78,7 @@
     * Telefone 2: " ".
     * Email: " "
     * RG: " "
+    * Orgão Expedidor: " "
     * CPF: " "
     * Faixas: N.A.
     * Observações: N.A.
