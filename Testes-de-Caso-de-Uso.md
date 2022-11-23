@@ -296,14 +296,14 @@ Dado que o seguinte Aluno foi registrado:
 4. Insira os dados do Professor
     * Nome: Digory
     * Registro CBJ: 34561
-    * Data de Nascimento: 12/12/1000
+    * Data de Nascimento: 12/12/1982
     * Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí
-    * Telefone 1: "abvfg"
+    * Telefone 1: "(86) 73242-9451"
     * Telefone 2: " ".
-    * Email:  @mail
-    * RG: 10.133.757
+    * Email:  digory@mail
+    * RG: 12.916.519-0
     * Orgão Expedidor: SSP
-    * CPF: 158.115.433
+    * CPF: 261.120.253-29
     * Faixas: N.A.
     * Observações: N.A.
 5. Selecione a entidade "JudoPlus"
@@ -323,9 +323,9 @@ Dado que o seguinte Aluno foi registrado:
     * Telefone 1: "abvfg"
     * Telefone 2: " ".
     * Email:  @mail
-    * RG: 10.133.757
+    * RG: 10133
     * Orgão Expedidor: SSP
-    * CPF: 158.115.433
+    * CPF: 158115
     * Faixas: N.A.
     * Observações: N.A.
 5. Verificar a mensagem de alerta sobre os campos inválidos.
@@ -379,14 +379,14 @@ Dado que o seguinte Professor foi registrado:
     • Registro FPIJ: 2
     • Nome: Digory
     • Registro CBJ: 34561
-    • Data de Nascimento: 12/12/1000
+    • Data de Nascimento: 12/12/1982
     • Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí
-    • Telefone 1: "abvfg"
+    • Telefone 1: "(86) 73242-9451"
     • Telefone 2: " ".
-    • Email:  @mail
-    • RG: 10.133.757
+    • Email:  digory@mail
+    • RG: 12.916.519-0
     • Orgão Expedidor: SSP
-    • CPF: 158.115.433
+    • CPF: 261.120.253-29
     • Entidade "JudoPlus"
 
 #### 5.3.1 Cenário 01
@@ -438,3 +438,50 @@ Dado que o seguinte Professor foi registrado:
 <!--------------------------------------------------->
 <!--------------------------------------------------->
 <!--------------------------------------------------->
+
+## 6. E3 - Buscar Professor
+
+### 6.1 Tabela de Cenários
+
+| Cenário 01| Fluxo Principal | |
+| :- | :- | :- |
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 4a |
+
+### 6.2 Tabela de Decisão
+
+| Condição | Cenário 01 |  Cenário 02 | 
+| :- | :- | :- | :- | :- |
+| Nome | Válido | Inválido |
+| Pós-condições| Professor(es) encontrado(s) | Nenhum professor encontrado |
+
+### 6.3 Roteiro de Teste
+Dado que o seguinte Professor foi registrado:
+• Registro FPIJ: 2
+    • Nome: Digory
+    • Registro CBJ: 34561
+    • Data de Nascimento: 12/12/1982
+    • Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí
+    • Telefone 1: "(86) 73242-9451"
+    • Telefone 2: " ".
+    • Email:  digory@mail
+    • RG: 12.916.519-0
+    • Orgão Expedidor: SSP
+    • CPF: 261.120.253-29
+    • Entidade "JudoPlus"
+
+#### 6.3.1 Cenário 01
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de buscar professor
+3. Forneça os dados conhecidos do professor:
+   * Nome: "Digory"
+4. Verificar a lista de professores encontrados
+
+
+#### 6.3.2 Cenário 02
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de buscar professor
+3. Forneça os dados de um professor não presente no sistema:
+   * Nome: "Bob"
+4. Verificar a mensagem de professor não encontrado
