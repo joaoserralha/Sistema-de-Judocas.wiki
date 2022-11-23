@@ -23,7 +23,8 @@
 | Orgão Expedidor | Válido | Válido | Vazio |
 | CPF | Válido | Inválido | Vazio |
 | Faixas | Válido | Válido | Válido |
-| Observações | Válido | Válido | Válido |
+| Entidade | Válido | Válido | Vazio |
+| Professor | Válido | Válido | Vazio |
 | Pós-condições| Cadastrado, emite a carteira de filiado | Erro: Dados inválidos, solicita o preenchimento | Erro: Dados obrigatórios não fornecidos, solicita o preenchimento |
 
 ### 1.3 Roteiro de Teste
@@ -45,7 +46,9 @@
     * CPF: 861.516.060-00
     * Faixas: N.A.
     * Observações: N.A.
-4. Verificar a mensagem de confirmação do cadastro e emissão da carteira de filiado.
+4. Seleciona uma entidade: JudoPlus
+5. Seleciona um professor: Digory
+6. Verificar a mensagem de confirmação do cadastro e emissão da carteira de filiado.
 
 
 #### 1.3.2 Cenário 02
@@ -58,14 +61,16 @@
     * Data de Nascimento: 12/12/1000
     * Endereço: Rua Deputado Benoni Portela, Número 877,  Bairro Gurupi, Teresina, Piauí
     * Telefone 1: "abvfg"
-    * Telefone 2: " ".
+    * Telefone 2: " "
     * Email:  @mail
     * RG: 46.363.893
     * Orgão Expedidor: SSP
     * CPF: 861.516.060
     * Faixas: N.A.
     * Observações: N.A.
-4. Verificar a mensagem de alerta sobre os campos inválidos.
+4. Seleciona uma entidade: JudoPlus
+5. Seleciona um professor: Digory
+6. Verificar a mensagem de alerta sobre os campos inválidos.
 
 #### 1.3.3 Cenário 03
 
@@ -124,6 +129,8 @@ Dado que o seguinte Aluno foi registrado:
     • CPF: 861.516.060-00
     • Faixas: N.A.
     • Observações: N.A.
+    • Professor: Digory
+    • Entidade: JudoPlus
 
 #### 2.3.1 Cenário 01
 
@@ -205,6 +212,8 @@ Dado que o seguinte Aluno foi registrado:
     • CPF: 861.516.060-00
     • Faixas: N.A.
     • Observações: N.A.
+    • Professor: Digory
+    • Entidade: JudoPlus
 
 #### 3.3.1 Cenário 01
 
@@ -222,3 +231,126 @@ Dado que o seguinte Aluno foi registrado:
 3. Forneça os dados de um aluno não presente no sistema:
    * Nome: "Bob"
 4. Verificar a mensagem de aluno não encontrado
+
+
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+
+
+## 4. E4 - Adicionar Professor
+
+### 4.1 Tabela de Cenários
+
+| Cenário 01| Fluxo Principal 4 | |
+| - | - | - |
+| Cenário 02 | Fluxo Principal 4 | Fluxo Alternativo 4.4a |
+| **Cenário 03**| **Fluxo Principal 5** | |
+| Cenário 04 | Fluxo Principal 5 | Fluxo Alternativo 7a |
+| Cenário 05 | Fluxo Principal 5 | Fluxo Alternativo 7b |
+
+### 4.2 Tabela de Decisão
+
+| Condição | Cenário 01 |  Cenário 02 |  Cenário 03 | Cenário 04 | Cenário 05 |
+| :- | :- | :- | :- | :- | :- |
+| Tem registro como aluno na FPIJ | Sim    | Sim    | Não      | Não      | Não   |
+| Nome                            | Válido |Inválido| Válido   | Válido   | Vazio |
+| Registro CBJ                    | N.A.   | N.A.   | Válido   | Válido   | Vazio | 
+| Data de nascimento              | N.A.   | N.A.   | Válido   | Inválido | Vazio |
+| Endereço                        | N.A.   | N.A.   | Válido   | Válido   | Vazio |
+| Telefone 1                      | N.A.   | N.A.   | Válido   | Inválido | Vazio |
+| Telefone 2                      | N.A.   | N.A.   | Válido   | Válido   | Vazio | 
+| Email                           | N.A.   | N.A.   | Válido   | Inválido | Vazio |
+| RG                              | N.A.   | N.A.   | Válido   | Inválido | Vazio |
+| Orgão Expedidor                 | N.A.   | N.A.   | Válido   | Válido   | Vazio |
+| CPF                             | N.A.   | N.A.   | Válido   | Inválido | Vazio |
+| Faixas                          | N.A.   | N.A.   | N.A.     | N.A.     | N.A.  |
+| Observações                     | N.A.   | N.A.   | N.A.     | N.A.     | N.A.  |
+| Pós-condições| Cadastrado, informa o número filiado | Professor não encontrado| Cadastrado, informa o número filiado | Erro: Dados inválidos, solicita o preenchimento | Erro: Dados obrigatórios não fornecidos, solicita o preenchimento |
+
+### 4.3 Roteiro de Teste
+
+#### 4.3.1 Cenário 01
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar professor
+3. Responda se o professor tem registro como aluno
+   * Selecione: "Sim"
+4. Busque o professor de nome "Digory"
+5. Selecione o professor da lista
+6. Verifique a confirmação do cadastro e número de filiado
+
+#### 4.3.2 Cenário 02
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar professor
+3. Responda se o professor tem registro como aluno
+   * Selecione: "Sim"
+4. Busque o professor de nome "Edmundo"
+5. Verifique que o professor não foi encontrado na lista
+   
+#### 4.3.3 Cenário 03
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar professor
+3. Responda se o professor tem registro como aluno
+   * Selecione: "Não"
+4. Insira os dados do Professor
+    * Nome: Digory
+    * Registro CBJ: 34561
+    * Data de Nascimento: 12/12/1000
+    * Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí
+    * Telefone 1: "abvfg"
+    * Telefone 2: " ".
+    * Email:  @mail
+    * RG: 10.133.757
+    * Orgão Expedidor: SSP
+    * CPF: 158.115.433
+    * Faixas: N.A.
+    * Observações: N.A.
+5. Selecione a entidade "JudoPlus"
+6. Verificar a mensagem de confirmação do cadastro e número de filiado.
+   
+#### 4.3.4 Cenário 04
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar professor
+3. Responda se o professor tem registro como aluno
+   * Selecione: "Não"
+4. Insira os dados do Professor
+    * Nome: Digory
+    * Registro CBJ: 34561
+    * Data de Nascimento: 12/12/1000
+    * Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí
+    * Telefone 1: "abvfg"
+    * Telefone 2: " ".
+    * Email:  @mail
+    * RG: 10.133.757
+    * Orgão Expedidor: SSP
+    * CPF: 158.115.433
+    * Faixas: N.A.
+    * Observações: N.A.
+5. Verificar a mensagem de alerta sobre os campos inválidos.
+
+#### 4.3.5 Cenário 05
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar professor
+3. Responda se o professor tem registro como aluno
+   * Selecione: "Não"
+4. Insira os dados do Professor
+    * Nome: " "
+    * Registro CBJ: " "
+    * Data de Nascimento: " "
+    * Endereço: " "
+    * Telefone 1: " "
+    * Telefone 2: " ".
+    * Email: " "
+    * RG: " "
+    * Orgão Expedidor: " "
+    * CPF: " "
+    * Faixas: N.A.
+    * Observações: N.A.
+4. Verificar a mensagem de alerta sobre os campos obrigatórios.
+
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+<!--------------------------------------------------->
