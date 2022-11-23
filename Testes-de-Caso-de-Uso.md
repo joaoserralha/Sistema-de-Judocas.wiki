@@ -24,6 +24,7 @@
 | CPF | Válido | Inválido | Vazio |
 | Faixas | Válido | Válido | Válido |
 | Observações | Válido | Válido | Válido |
+| Pós-condições| Cadastrado, emite a carteira de filiado | Erro: Dados inválidos | Erro: Dados obrigatórios não fornecidos |
 
 ### 1.3 Roteiro de Teste
 
