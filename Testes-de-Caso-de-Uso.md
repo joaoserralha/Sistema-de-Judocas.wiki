@@ -632,3 +632,44 @@ Dado que a seguinte entidade foi registrada:
 <!--------------------------------------------------->
 <!--------------------------------------------------->
 <!--------------------------------------------------->
+
+
+## 9. E9 - Buscar Entidade
+
+### 9.1 Tabela de Cenários
+
+| Cenário 01| Fluxo Principal | |
+| :- | :- | :- |
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 4a |
+
+### 9.2 Tabela de Decisão
+
+| Condição | Cenário 01 |  Cenário 02 | 
+| :- | :- | :- | :- | :- |
+| Nome | Válido | Inválido |
+| Pós-condições| Entidade(s) encontrada(s) | Nenhuma entidade encontrado |
+
+### 9.3 Roteiro de Teste
+Dado que a seguinte entidade foi registrada:
+    • Nome: JudoPlus
+    • CNPJ: 62.055.474/0001-98
+    • Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí
+    • Telefone 1: (86) 64675-4661
+    • Telefone 2: (11) 25145-9460.
+
+#### 9.3.1 Cenário 01
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de buscar entidade
+3. Forneça os dados conhecidos do entidade:
+   * Nome: "JudoPlus"
+4. Verificar a lista de entidades encontrados
+
+
+#### 9.3.2 Cenário 02
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de buscar entidade
+3. Forneça os dados de um entidade não presente no sistema:
+   * Nome: "Cobra Kai"
+4. Verificar a mensagem de entidade não encontrado
