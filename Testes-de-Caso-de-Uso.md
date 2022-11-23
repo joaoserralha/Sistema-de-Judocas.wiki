@@ -485,3 +485,68 @@ Dado que o seguinte Professor foi registrado:
 3. Forneça os dados de um professor não presente no sistema:
    * Nome: "Bob"
 4. Verificar a mensagem de professor não encontrado
+
+
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+
+## 7. E7 - Adicionar Entidade
+
+### 7.1 Tabela de Cenários
+
+| Cenário 01| Fluxo Principal | |
+| - | - | - |
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 5a |
+| Cenário 03 | Fluxo Principal | Fluxo Alternativo 5b |
+
+
+### 7.2 Tabela de Decisão
+
+| Condição | Cenário 01 |  Cenário 02 |  Cenário 03 |
+| :- | :- | :- |  :- |
+| Nome       | Válido | Válido | Vazio |
+| Telefone 1 | Válido | Inválido | Vazio |
+| Telefone 2 | Válido | Inválido | Vazio |
+| CNPJ       | Válido | Inválido | Vazio |
+| Endereço   | Válido | Válido | Vazio |
+| Pós-condições| Cadastrado | Erro: Dados inválidos, solicita o preenchimento | Erro: Dados obrigatórios não fornecidos, solicita o preenchimento |
+
+### 7.3 Roteiro de Teste
+
+#### 7.3.1 Cenário 01
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar entidade
+3. Insira os dados da Entidade
+    * Nome: JudoPlus
+    * CNPJ: 62.055.474/0001-98
+    * Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí
+    * Telefone 1: (86) 64675-4661
+    * Telefone 2: (11) 25145-9460.
+4. Verificar a mensagem de confirmação do cadastro
+
+
+#### 7.3.2 Cenário 02
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar entidade
+3. Insira os dados da Entidade
+    * Nome: JudoPlus
+    * CNPJ: 62055474
+    * Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí
+    * Telefone 1: "as25145"
+    * Telefone 2: "bbc1afds".
+4. Verificar a mensagem de alerta sobre os campos inválidos.
+
+#### 7.3.3 Cenário 03
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de cadastrar entidade
+3. Insira os dados do Entidade
+    * Nome: " "
+    * CNPJ: " "
+    * Endereço: " "
+    * Telefone 1: " "
+    * Telefone 2: " "
+4. Verificar a mensagem de alerta sobre os campos obrigatórios.
