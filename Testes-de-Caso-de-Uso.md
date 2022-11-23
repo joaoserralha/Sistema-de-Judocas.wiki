@@ -550,3 +550,85 @@ Dado que o seguinte Professor foi registrado:
     * Telefone 1: " "
     * Telefone 2: " "
 4. Verificar a mensagem de alerta sobre os campos obrigatórios.
+
+
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+
+
+## 8. E8 - Atualizar Entidade
+
+### 8.1 Tabela de Cenários
+
+| Cenário 01| Fluxo Principal | |
+| - | - | - |
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 3a |
+| Cenário 03 | Fluxo Principal | Fluxo Alternativo 6a |
+| Cenário 04 | Fluxo Principal | Fluxo Alternativo 6b |
+ 
+### 8.2 Tabela de Decisão
+
+| Condição | Cenário 01 |  Cenário 02 |  Cenário 03 |  Cenário 04 |
+| :- | :- | :- | :- | :- |
+| Nome       | N.A.   | Válido | N.A      | Vazio | 
+| Telefone 1 | Válido | Válido | Inválido | Vazio |
+| Pós-condições| Atualizado | Atualizado | Erro: Dados inválidos, solicita o preenchimento | Erro: Dados obrigatórios não foram fornecidos, solicita o preenchimento |
+
+### 8.3 Roteiro de Teste
+Dado que a seguinte entidade foi registrada:
+    • Nome: JudoPlus
+    • CNPJ: 62.055.474/0001-98
+    • Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí
+    • Telefone 1: (86) 64675-4661
+    • Telefone 2: (11) 25145-9460.
+
+#### 8.3.1 Cenário 01
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de atualizar entidade
+3. Forneça o número de registro FPIJ: "1"
+4. Forneça os novos dados do entidade:
+   * Telefone 1: (86) 76759-1488
+5. Seleciona o botão de atualizar dados
+6. Verificar a mensagem de confirmação da atualização
+
+
+#### 8.3.2 Cenário 02
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de atualizar entidade
+3. Selecione a opção de procurar entidade
+4. Forneça os dados conhecidos do entidade:
+   * Nome: "JudoPlus"
+5. Selecione o entidade na lista
+6. Forneça os novos dados do entidade:
+   * Telefone 1: (86) 76759-1488
+7. Seleciona o botão de atualizar dados
+8. Verificar a mensagem de confirmação da atualização 
+
+#### 8.3.3 Cenário 03
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de atualizar entidade
+3. Forneça o número de registro FPIJ: "1"
+4. Forneça os novos dados do entidade:
+   * Telefone 1: "as25145"
+5. Seleciona o botão de atualizar dados
+6. Verificar a mensagem de alerta sobre os campos inválidos.
+
+#### 8.3.4 Cenário 04
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de atualizar entidade
+3. Forneça o número de registro FPIJ: "1"
+4. Forneça os novos dados do entidade:
+   * Nome: " " 
+   * Telefone 1: " "
+5. Seleciona o botão de atualizar dados
+6. Verificar a mensagem de alerta sobre os campos obrigatórios não preenchidos.
+
+
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+<!--------------------------------------------------->
