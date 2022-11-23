@@ -114,14 +114,14 @@ Dado que o seguinte Aluno foi registrado:
     • Registro FPIJ: 1
     • Nome: John Doe
     • Registro CBJ: 12345
-    • Data de Nascimento: 12/12/1000
+    • Data de Nascimento: 01/01/2001
     • Endereço: Rua Deputado Benoni Portela, Número 877,  Bairro Gurupi, Teresina, Piauí
-    • Telefone 1: "abvfg"
-    • Telefone 2: " ".
-    • Email:  @mail
-    • RG: 46.363.893
+    • Telefone 1: (11) 25145-9460
+    • Telefone 2: " "
+    • Email: johndoe@mail.com
+    • RG: 46.363.893-1
     • Orgão Expedidor: SSP
-    • CPF: 861.516.060
+    • CPF: 861.516.060-00
     • Faixas: N.A.
     • Observações: N.A.
 
@@ -169,3 +169,56 @@ Dado que o seguinte Aluno foi registrado:
    * Email: ""
 5. Seleciona o botão de atualizar dados
 6. Verificar a mensagem de alerta sobre os campos obrigatórios não preenchidos.
+
+
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+<!--------------------------------------------------->
+
+## 3. E3 - Buscar Aluno
+
+### 3.1 Tabela de Cenários
+
+| Cenário 01| Fluxo Principal | |
+| :- | :- | :- |
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 4a |
+
+### 3.2 Tabela de Decisão
+
+| Condição | Cenário 01 |  Cenário 02 | 
+| :- | :- | :- | :- | :- |
+| Nome | Válido | Inválido |
+| Pós-condições| Aluno(s) encontrado(s) | Nenhum aluno encontrado |
+
+### 3.3 Roteiro de Teste
+Dado que o seguinte Aluno foi registrado:
+    • Registro FPIJ: 1
+    • Nome: John Doe
+    • Registro CBJ: 12345
+    • Data de Nascimento: 01/01/2001
+    • Endereço: Rua Deputado Benoni Portela, Número 877,  Bairro Gurupi, Teresina, Piauí
+    • Telefone 1: (11) 25145-9460
+    • Telefone 2: " "
+    • Email: johndoe@mail.com
+    • RG: 46.363.893-1
+    • Orgão Expedidor: SSP
+    • CPF: 861.516.060-00
+    • Faixas: N.A.
+    • Observações: N.A.
+
+#### 3.3.1 Cenário 01
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de buscar aluno
+3. Forneça os dados conhecidos do aluno:
+   * Nome: "John Doe"
+4. Verificar a lista de alunos encontrados
+
+
+#### 3.3.2 Cenário 02
+
+1. Assegure que a tela atual seja a principal
+2. Selecione a opção de buscar aluno
+3. Forneça os dados de um aluno não presente no sistema:
+   * Nome: "Bob"
+4. Verificar a mensagem de aluno não encontrado
