@@ -116,21 +116,23 @@
 
 ### 2.3 Roteiro de Teste
 Dado que o seguinte Aluno foi registrado:
-    • Registro FPIJ: 1
-    • Nome: John Doe
-    • Registro CBJ: 12345
-    • Data de Nascimento: 01/01/2001
-    • Endereço: Rua Deputado Benoni Portela, Número 877,  Bairro Gurupi, Teresina, Piauí
-    • Telefone 1: (11) 25145-9460
-    • Telefone 2: " "
-    • Email: johndoe@mail.com
-    • RG: 46.363.893-1
-    • Orgão Expedidor: SSP
-    • CPF: 861.516.060-00
-    • Faixas: N.A.
-    • Observações: N.A.
-    • Professor: Digory
-    • Entidade: JudoPlus
+<ul>
+    <li>Registro FPIJ: 1</li>
+    <li>Nome: John Doe</li>
+    <li>Registro CBJ: 12345</li>
+    <li>Data de Nascimento: 01/01/2001</li>
+    <li>Endereço: Rua Deputado Benoni Portela, Número 877,  Bairro Gurupi, Teresina, Piauí</li>
+    <li>Telefone 1: (11) 25145-9460</li>
+    <li>Telefone 2: " "</li>
+    <li>Email: johndoe@mail.com</li>
+    <li>RG: 46.363.893-1</li>
+    <li>Orgão Expedidor: SSP</li>
+    <li>CPF: 861.516.060-00</li>
+    <li>Faixas: N.A.</li>
+    <li>Observações: N.A.</li>
+    <li>Professor: Digory</li>
+    <li>Entidade: JudoPlus</li>
+</ul>
 
 #### 2.3.1 Cenário 01
 
@@ -193,27 +195,29 @@ Dado que o seguinte Aluno foi registrado:
 ### 3.2 Tabela de Decisão
 
 | Condição | Cenário 01 |  Cenário 02 | 
-| :- | :- | :- | :- | :- |
+| :- | :- | :- |
 | Nome | Válido | Inválido |
 | Pós-condições| Aluno(s) encontrado(s) | Nenhum aluno encontrado |
 
 ### 3.3 Roteiro de Teste
 Dado que o seguinte Aluno foi registrado:
-    • Registro FPIJ: 1
-    • Nome: John Doe
-    • Registro CBJ: 12345
-    • Data de Nascimento: 01/01/2001
-    • Endereço: Rua Deputado Benoni Portela, Número 877,  Bairro Gurupi, Teresina, Piauí
-    • Telefone 1: (11) 25145-9460
-    • Telefone 2: " "
-    • Email: johndoe@mail.com
-    • RG: 46.363.893-1
-    • Orgão Expedidor: SSP
-    • CPF: 861.516.060-00
-    • Faixas: N.A.
-    • Observações: N.A.
-    • Professor: Digory
-    • Entidade: JudoPlus
+<ul>
+   <li>Registro FPIJ: 1</li>
+   <li>Nome: John Doe</li>
+   <li>Registro CBJ: 12345</li>
+   <li>Data de Nascimento: 01/01/2001</li>
+   <li>Endereço: Rua Deputado Benoni Portela, Número 877,  Bairro Gurupi, Teresina, Piauí</li>
+   <li>Telefone 1: (11) 25145-9460</li>
+   <li>Telefone 2: " "</li>
+   <li>Email: johndoe@mail.com</li>
+   <li>RG: 46.363.893-1</li>
+   <li>Orgão Expedidor: SSP</li>
+   <li>CPF: 861.516.060-00</li>
+   <li>Faixas: N.A.</li>
+   <li>Observações: N.A.</li>
+   <li>Professor: Digory</li>
+   <li>Entidade: JudoPlus</li>
+</ul>
 
 #### 3.3.1 Cenário 01
 
@@ -376,18 +380,20 @@ Dado que o seguinte Aluno foi registrado:
 
 ### 5.3 Roteiro de Teste
 Dado que o seguinte Professor foi registrado:
-    • Registro FPIJ: 2
-    • Nome: Digory
-    • Registro CBJ: 34561
-    • Data de Nascimento: 12/12/1982
-    • Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí
-    • Telefone 1: "(86) 73242-9451"
-    • Telefone 2: " ".
-    • Email:  digory@mail
-    • RG: 12.916.519-0
-    • Orgão Expedidor: SSP
-    • CPF: 261.120.253-29
-    • Entidade "JudoPlus"
+<ul>
+   <li>Registro FPIJ: 2</li>
+   <li>Nome: Digory</li>
+   <li>Registro CBJ: 34561</li>
+   <li>Data de Nascimento: 12/12/1982</li>
+   <li>Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí</li>
+   <li>Telefone 1: "(86) 73242-9451"</li>
+   <li>Telefone 2: " ".</li>
+   <li>Email:  digory@mail</li>
+   <li>RG: 12.916.519-0</li>
+   <li>Orgão Expedidor: SSP</li>
+   <li>CPF: 261.120.253-29</li>
+   <li>Entidade "JudoPlus"</li>
+</ul>
 
 #### 5.3.1 Cenário 01
 
@@ -450,24 +456,26 @@ Dado que o seguinte Professor foi registrado:
 ### 6.2 Tabela de Decisão
 
 | Condição | Cenário 01 |  Cenário 02 | 
-| :- | :- | :- | :- | :- |
+| :- | :- | :- |
 | Nome | Válido | Inválido |
 | Pós-condições| Professor(es) encontrado(s) | Nenhum professor encontrado |
 
 ### 6.3 Roteiro de Teste
 Dado que o seguinte Professor foi registrado:
-• Registro FPIJ: 2
-    • Nome: Digory
-    • Registro CBJ: 34561
-    • Data de Nascimento: 12/12/1982
-    • Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí
-    • Telefone 1: "(86) 73242-9451"
-    • Telefone 2: " ".
-    • Email:  digory@mail
-    • RG: 12.916.519-0
-    • Orgão Expedidor: SSP
-    • CPF: 261.120.253-29
-    • Entidade "JudoPlus"
+<ul>
+   <li>Registro FPIJ: 2</li>
+   <li>Nome: Digory</li>
+   <li>Registro CBJ: 34561</li>
+   <li>Data de Nascimento: 12/12/1982</li>
+   <li>Endereço: Rua Sepá, Número 11,  Bairro Algum, Teresina, Piauí</li>
+   <li>Telefone 1: "(86) 73242-9451"</li>
+   <li>Telefone 2: " "</li>
+   <li>Email:  digory@mail</li>
+   <li>RG: 12.916.519-0</li>
+   <li>Orgão Expedidor: SSP</li>
+   <li>CPF: 261.120.253-29</li>
+   <li>Entidade "JudoPlus"</li>
+</ul>
 
 #### 6.3.1 Cenário 01
 
@@ -577,11 +585,13 @@ Dado que o seguinte Professor foi registrado:
 
 ### 8.3 Roteiro de Teste
 Dado que a seguinte entidade foi registrada:
-    • Nome: JudoPlus
-    • CNPJ: 62.055.474/0001-98
-    • Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí
-    • Telefone 1: (86) 64675-4661
-    • Telefone 2: (11) 25145-9460.
+<ul>
+   <li>Nome: JudoPlus</li>
+   <li>CNPJ: 62.055.474/0001-98</li>
+   <li>Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí</li>
+   <li>Telefone 1: (86) 64675-4661</li>
+   <li>Telefone 2: (11) 25145-9460.</li>
+</ul>
 
 #### 8.3.1 Cenário 01
 
@@ -645,17 +655,19 @@ Dado que a seguinte entidade foi registrada:
 ### 9.2 Tabela de Decisão
 
 | Condição | Cenário 01 |  Cenário 02 | 
-| :- | :- | :- | :- | :- |
+| :- | :- | :- |
 | Nome | Válido | Inválido |
 | Pós-condições| Entidade(s) encontrada(s) | Nenhuma entidade encontrado |
 
 ### 9.3 Roteiro de Teste
 Dado que a seguinte entidade foi registrada:
-    • Nome: JudoPlus
-    • CNPJ: 62.055.474/0001-98
-    • Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí
-    • Telefone 1: (86) 64675-4661
-    • Telefone 2: (11) 25145-9460.
+<ul>
+   <li>Nome: JudoPlus</li>
+   <li>CNPJ: 62.055.474/0001-98</li>
+   <li>Endereço: Rua Deputado Benoni Portela, Número 880,  Bairro Gurupi, Teresina, Piauí</li>
+   <li>Telefone 1: (86) 64675-4661</li>
+   <li>Telefone 2: (11) 25145-9460.</li>
+</ul>
 
 #### 9.3.1 Cenário 01
 
