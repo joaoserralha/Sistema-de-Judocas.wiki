@@ -137,11 +137,11 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 | E9-1 | O Sistema deve permitir ao Secretário buscar dados de entidades através do nome da entidade |
 | E9-2 | Caso o Secretário não forneça um nome no campo de busca, o Sistema deve retornar todas as entidades cadastradas |
 | E10-1 | O Sistema deve permitir ao Secretário visualizar e imprimir relatórios de alunos, professores e entidades cadastrados no sistema |
-| E12-1 | O Sistema deve emitir a carteira de filiado após o cadastro (Requisitos E1 e E4) |
-| E12-2 | O Sistema deve emitir outras vias da carteira de filiado, caso o filiado solicite |
-| E12-3 | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados |
-| H13-1 | Permite a emissão de lista do filiados que aniversariam no mês corrente |
-| H13-2 | O Secretário pode também escolher o mês, do qual deseja obter a lista de aniversariantes |
+| E11-1 | O Sistema deve emitir a carteira de filiado após o cadastro (Requisitos E1 e E4) |
+| E11-2 | O Sistema deve emitir outras vias da carteira de filiado, caso o filiado solicite |
+| E11-3 | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados |
+| E12-1 | Permite a emissão de lista do filiados que aniversariam no mês corrente |
+| E12-2 | O Secretário pode também escolher o mês, do qual deseja obter a lista de aniversariantes |
 
 #### 5. Requisitos Não-Funcionais
 
